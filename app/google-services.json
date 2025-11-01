@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "679498988611",
+    "firebase_url": "https://aquabite-1e456-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "aquabite-1e456",
+    "storage_bucket": "aquabite-1e456.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679498988611:android:a66ee94872d03c2d83e8f6",
+        "android_client_info": {
+          "package_name": "com.lark.aquabite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA87gPy6_8ZO3kefeATYupcTLBttUy-m_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
